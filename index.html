@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magno Fitness - Personal Trainer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    
+    <!-- Floating Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">MAGNO</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Entrena como</span>
+                    <span class="title-highlight">MAGNO</span>
+                </h1>
+                <p class="hero-subtitle">Con un plan de entrenamiento personalizado, diseñado para ti.</p>
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn btn-primary">
+                        <span>Conoce mis servicios</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contacto" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        <span>Contáctame</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Clientes Transformados</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Años de Experiencia</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">% Satisfacción</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre Mí Section -->
+    <section id="sobre-mi" class="section sobre-mi">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Quién soy: Tu Personal Trainer</h2>
+                <div class="section-subtitle">Conoce la historia detrás de MAGNO</div>
+            </div>
+            
+            <div class="about-content">
+                <div class="profile-container">
+                    <div class="profile-image-wrapper">
+                        <img src="tu_foto.jpg" alt="Magno - Personal Trainer" class="profile-img">
+                        <div class="profile-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="bio-content">
+                    <div class="bio-text">
+                        <h3>Tu Personal Trainer, <span class="highlight">Magno</span></h3>
+                        <p>Soy conocido por mis amigos y clientes como <strong>Magno</strong>. Un apodo que me ha acompañado desde la escuela y que hoy representa mi enfoque en el entrenamiento: <strong>ser grande en disciplina, esfuerzo y resultados</strong>.</p>
+                        <p>Con más de 5 años de experiencia transformando vidas, mi misión es ayudarte a alcanzar tu mejor versión a través de entrenamientos personalizados y un acompañamiento integral.</p>
+                    </div>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>Musculación</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-running"></i>
+                            <span>Deportivo</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-apple-alt"></i>
+                            <span>Nutrición</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Seguimiento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="section servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mis Servicios</h2>
+                <div class="section-subtitle">Planes anuales diseñados para tu éxito</div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-tilt>
+                    <div class="card-header">
+                        <div class="service-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Musculación Personalizada</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Programas diseñados para hipertrofia, fuerza y tonificación, adaptados a tu nivel y objetivos.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Rutinas personalizadas</li>
+                            <li><i class="fas fa-check"></i> Seguimiento semanal</li>
+                            <li><i class="fas fa-check"></i> Ajustes progresivos</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">$1,200<span class="period">/año</span></span>
+                        <a href="#contacto" class="btn-card">Elegir Plan</a>
+                    </div>
+                </div>
+
+                <div class="service-card featured" data-tilt>
+                    <div class="popular-badge">Más Popular</div>
+                    <div class="card-header">
+                        <div class="service-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Entrenamiento Deportivo</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Mejora tu rendimiento en deportes específicos, enfocado en agilidad, resistencia y potencia.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Entrenamiento específico</li>
+                            <li><i class="fas fa-check"></i> Análisis de rendimiento</li>
+                            <li><i class="fas fa-check"></i> Preparación competitiva</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">$1,500<span class="period">/año</span></span>
+                        <a href="#contacto" class="btn-card">Elegir Plan</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="card-header">
+                        <div class="service-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h3>Asesoría Nutricional</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Planes de alimentación complementarios para optimizar tus resultados de entrenamiento.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Plan nutricional</li>
+                            <li><i class="fas fa-check"></i> Recetas saludables</li>
+                            <li><i class="fas fa-check"></i> Suplementación</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">$800<span class="period">/año</span></span>
+                        <a href="#contacto" class="btn-card">Elegir Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section id="testimonios" class="section testimonios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ellos ya transformaron su vida</h2>
+                <div class="section-subtitle">Historias reales de éxito</div>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonials-carousel">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p>"Magno me ayudó a superar mis límites y a lograr el físico que siempre quise. ¡Totalmente recomendado!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="alumno1.jpg" alt="Cliente 1" class="author-img">
+                                <div class="author-info">
+                                    <h4>María González</h4>
+                                    <span>Transformación: -15kg</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p>"El plan de entrenamiento fue desafiante pero increíble. Los resultados se notan en mi energía y en mi fuerza. ¡Gracias, Magno!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="alumno2.jpg" alt="Cliente 2" class="author-img">
+                                <div class="author-info">
+                                    <h4>Carlos Ruiz</h4>
+                                    <span>Ganancia: +8kg músculo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p>"Nunca pensé que podría entrenar para un triatlón, pero Magno me guió paso a paso. Su conocimiento es impresionante."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="alumno3.jpg" alt="Cliente 3" class="author-img">
+                                <div class="author-info">
+                                    <h4>Ana López</h4>
+                                    <span>Meta: Triatlón completado</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                    </div>
+                    <button class="carousel-btn next" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="section contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contáctame para empezar</h2>
+                <div class="section-subtitle">Da el primer paso hacia tu transformación</div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Teléfono</h4>
+                            <p>+54 11 1234-5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>magno@fitness.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Ubicación</h4>
+                            <p>Buenos Aires, Argentina</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Tu Nombre" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="musculacion">Musculación Personalizada</option>
+                            <option value="deportivo">Entrenamiento Deportivo</option>
+                            <option value="nutricion">Asesoría Nutricional</option>
+                        </select>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Tu Mensaje" required></textarea>
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <span>Enviar Mensaje</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">MAGNO</span>
+                    <p>Transformando vidas a través del fitness</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#sobre-mi">Sobre Mí</a></li>
+                            <li><a href="#servicios">Servicios</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Servicios</h4>
+                        <ul>
+                            <li><a href="#servicios">Musculación</a></li>
+                            <li><a href="#servicios">Entrenamiento Deportivo</a></li>
+                            <li><a href="#servicios">Asesoría Nutricional</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Magno Fitness. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
